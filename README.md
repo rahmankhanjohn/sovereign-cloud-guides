@@ -8,14 +8,14 @@ Maintained by [Rahman Khan](https://github.com/rahmankhanjohn) | [Pico Public Cl
 
 ## Guides
 
-| Guide | Description | Article |
-|-------|-------------|---------|
-| [PQC Migration Guide](pqc-migration-guide.md) | 18-month sprint to quantum-resistant infrastructure | Article 39 |
-| [DNS Failover Budget](dns-failover-budget.md) | Measuring real user-visible failover recovery | Article 41 |
-| [Oracle to Postgres Migration](oracle-to-postgres-migration.md) | Migration tooling, tooling, validation | Articles 38, 42, 44 |
-| [Sovereign DNS & GSLB](sovereign-dns-gslb.md) | Kaliakair-Jashore GSLB design, sub-90s failover | Article 43 |
-| [Time-Series on Postgres](time-series-on-postgres.md) | epoch.picopublic.cloud architecture | Article 40 |
-| [CloudNativePG at Scale](cloudnativepg-at-scale.md) | 10,000 clusters, one operator | Article 45 |
+| Guide | Description | Article | Status |
+|-------|-------------|---------|--------|
+| [PQC Migration Guide](pqc-migration-guide.md) | 18-month sprint to quantum-resistant infrastructure | Article 39 | ✅ Published |
+| [DNS Failover Budget](dns-failover-budget.md) | Measuring real user-visible failover recovery | Article 41 | ✅ Published |
+| Oracle to Postgres Migration | Migration tooling, validation | Articles 38, 42, 44 | Forthcoming |
+| Sovereign DNS & GSLB | Kaliakair-Jashore GSLB design, sub-90s failover | Article 43 | Forthcoming |
+| Time-Series on Postgres | epoch.picopublic.cloud architecture | Article 40 | Forthcoming |
+| CloudNativePG at Scale | 10,000 clusters, one operator | Article 45 | Forthcoming |
 
 ---
 
